@@ -356,6 +356,10 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
 .build-step .btext p + .bullets{margin-top:10px}
 .build-step .btext .bullets{margin:0; padding-left:1.1em; color:var(--muted); max-width:500px}
 .build-step .btext .bullets li{margin:4px 0}
+.build-step.text-only .btext{flex-basis:100%}
+.build-step .gallery{flex:1 1 460px; min-width:0; grid-template-columns:repeat(2,1fr)}
+.build-step .gallery .slot-media{height:auto; aspect-ratio:4/3; object-fit:contain; background:var(--surface)}
+.build-step .gallery .slot-media:first-of-type{grid-column:1/-1; aspect-ratio:16/7}
 @media (max-width:760px){.build-step{gap:22px} .build-step .shot{flex-basis:100%}}
 /* "See project →" links in the experience timeline */
 .tl-links{margin-top:10px}
@@ -826,21 +830,19 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
           <section class="proj-block reveal"><p class="lbl">Problem</p><p>Small tactical teams need a lightweight, portable way to detect, identify, track, and neutralize Group 1 drone threats.</p></section>
           <section class="proj-block reveal"><p class="lbl">What I did</p>
             <div class="build">
-              <div class="build-step">
-                <figure class="shot media-slot reveal" data-lightbox><img class="slot-media" src="assets/afrl-step3.jpg" alt="Preliminary design review" loading="lazy"><figcaption class="slot-label">[Render, when cleared]</figcaption></figure>
-                <div class="btext reveal"><span class="n">Analysis</span><h3>Preliminary Design Review</h3><p>Co-authored our 85-page PDR, which set the threat, mission, and concept.</p></div>
+              <div class="build-step text-only">
+                <div class="btext reveal"><span class="n">Design</span><h3>Preliminary Design Review</h3><p>Co-authored our 85-page PDR, which set the threat, mission, and concept.</p></div>
               </div>
               <div class="build-step">
-                <figure class="shot media-slot reveal" data-lightbox data-label="Thermal analysis"><img class="slot-media" src="assets/afrl-thermal.jpg" alt="Final run: temperature contour through the sealed electronics enclosure" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-temps.png" alt="Final run: converged component temperatures" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-r001.png" alt="Worst-case baseline run: component temperatures with the fan off" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-model.png" alt="Simplified CAD model used for the simulation" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-faces.png" alt="Enclosure faces used for solar and convection boundary conditions" loading="lazy"><figcaption class="slot-label">[Thermal simulation]</figcaption></figure>
+                <figure class="gallery media-slot reveal" data-lightbox data-label="Thermal analysis figures"><img class="slot-media" src="assets/afrl-thermal.jpg" alt="Final run: temperature contour through the sealed electronics enclosure" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-temps.png" alt="Final run: converged component temperatures" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-r001.png" alt="Worst-case baseline run: component temperatures with the fan off" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-model.png" alt="Simplified CAD model used for the simulation" loading="lazy"><figcaption class="slot-label">[Thermal simulation]</figcaption></figure>
                 <div class="btext reveal"><span class="n">Analysis</span><h3>Thermal analysis in Ansys Fluent</h3><p>Spent 30+ hours on CFD thermal analysis of the sealed electronics enclosure.</p><ul class="bullets"><li>Ran 8 simulations against worst-case heat, sun, and touch-temperature limits.</li><li>At full power, every component stays within its limit up to about 34 °C ambient.</li><li>Compared fixes: a reflective coating, a lower processor power mode, and an aluminum mounting plate.</li></ul></div>
+              </div>
+              <div class="build-step text-only">
+                <div class="btext reveal"><span class="n">Design &amp; Analysis</span><h3>Critical Design Review</h3><p>Co-authored our 218-page CDR. Next up: build and test.</p></div>
               </div>
               <div class="build-step">
                 <figure class="shot media-slot reveal" data-lightbox><img class="slot-media" src="assets/afrl-dan.jpg" alt="Deployable acoustic sensor node concept" loading="lazy"><figcaption class="slot-label">[Sensor-node concept, when cleared]</figcaption></figure>
                 <div class="btext reveal"><span class="n">R&amp;D</span><h3>Deployable acoustic sensor network</h3><p>Researched a portable network of low-cost acoustic nodes to extend detection range and triangulate drones.</p><ul class="bullets"><li>Studied fielded and research networks to ground the concept.</li><li>Wrote the concept of operations and a first-pass node design and bill of materials.</li><li>Mapped the risks, so it is pursued as a stretch goal after the core system.</li></ul></div>
-              </div>
-              <div class="build-step">
-                <figure class="shot media-slot reveal" data-lightbox><img class="slot-media" src="assets/afrl-cdr.jpg" alt="Critical Design Review" loading="lazy"><figcaption class="slot-label">[Render, when cleared]</figcaption></figure>
-                <div class="btext reveal"><span class="n">Analysis</span><h3>Critical Design Review</h3><p>Co-authored our 218-page CDR. Next up: build and test.</p></div>
               </div>
             </div>
           </section>
@@ -858,9 +860,7 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
           <img class="slot-media" src="assets/afrl-thermal.jpg" alt="Ansys Fluent temperature contour through the enclosure" loading="lazy">
           <img class="slot-media" src="assets/afrl-thermal-temps.png" alt="Converged component temperatures from a thermal run" loading="lazy">
           <img class="slot-media" src="assets/afrl-thermal-r001.png" alt="Worst-case baseline run, fan off" loading="lazy">
-          <img class="slot-media" src="assets/afrl-thermal-model.png" alt="Simplified CAD model used for the simulation" loading="lazy">
-          <img class="slot-media" src="assets/afrl-thermal-faces.png" alt="Enclosure faces used for boundary conditions" loading="lazy">
-          <img class="slot-media" src="assets/afrl-g1.jpg" alt="AFRL render" loading="lazy">
+          <img class="slot-media" src="assets/afrl-thermal-model.png" alt="Simplified CAD model used for the simulation" loading="lazy">          <img class="slot-media" src="assets/afrl-g1.jpg" alt="AFRL render" loading="lazy">
           <img class="slot-media" src="assets/afrl-g2.jpg" alt="AFRL render" loading="lazy">
           <figcaption class="slot-label">[AFRL gallery — renders when cleared]</figcaption>
         </figure>
