@@ -358,8 +358,7 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
 .build-step .btext .bullets li{margin:4px 0}
 .build-step.text-only .btext{flex-basis:100%}
 .build-step .gallery{flex:1 1 460px; min-width:0; grid-template-columns:repeat(2,1fr)}
-.build-step .gallery .slot-media{height:auto; aspect-ratio:4/3; object-fit:contain; background:var(--surface)}
-.build-step .gallery .slot-media:first-of-type{grid-column:1/-1; aspect-ratio:16/7}
+.build-step .gallery .slot-media{height:auto; grid-column:1/-1; aspect-ratio:2/1; object-fit:contain; background:var(--surface)}
 @media (max-width:760px){.build-step{gap:22px} .build-step .shot{flex-basis:100%}}
 /* "See project →" links in the experience timeline */
 .tl-links{margin-top:10px}
@@ -834,8 +833,8 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
                 <div class="btext reveal"><span class="n">Design</span><h3>Preliminary Design Review</h3><p>Co-authored our 85-page PDR, which set the threat, mission, and concept.</p></div>
               </div>
               <div class="build-step">
-                <figure class="gallery media-slot reveal" data-lightbox data-label="Thermal analysis figures"><img class="slot-media" src="assets/afrl-thermal.jpg" alt="Final run: temperature contour through the sealed electronics enclosure" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-temps.png" alt="Final run: converged component temperatures" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-r001.png" alt="Worst-case baseline run: component temperatures with the fan off" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-model.png" alt="Simplified CAD model used for the simulation" loading="lazy"><figcaption class="slot-label">[Thermal simulation]</figcaption></figure>
-                <div class="btext reveal"><span class="n">Analysis</span><h3>Thermal analysis in Ansys Fluent</h3><p>Spent 30+ hours on CFD thermal analysis of the sealed electronics enclosure.</p><ul class="bullets"><li>Ran 8 simulations against worst-case heat, sun, and touch-temperature limits.</li><li>At full power, every component stays within its limit up to about 34 °C ambient.</li><li>Compared fixes: a reflective coating, a lower processor power mode, and an aluminum mounting plate.</li></ul></div>
+                <figure class="gallery media-slot reveal" data-lightbox data-label="Thermal analysis figures"><img class="slot-media" src="assets/afrl-thermal.jpg" alt="Final run: temperature contour through the sealed electronics enclosure" loading="lazy"><img class="slot-media" src="assets/afrl-thermal-temps.png" alt="Final run: converged component temperatures" loading="lazy"><figcaption class="slot-label">[Thermal simulation]</figcaption></figure>
+                <div class="btext reveal"><span class="n">Analysis</span><h3>Thermal analysis in Ansys Fluent</h3><p>Spent 30+ hours on CFD thermal analysis of the sealed electronics enclosure.</p><ul class="bullets"><li>Ran 8 simulations against worst-case heat, sun, and touch-temperature limits.</li><li>Analyzed a reflective coating, a lower processor power mode, and an aluminum mounting plate to lower component temperatures.</li></ul></div>
               </div>
               <div class="build-step text-only">
                 <div class="btext reveal"><span class="n">Design &amp; Analysis</span><h3>Critical Design Review</h3><p>Co-authored our 218-page CDR. Next up: build and test.</p></div>
@@ -858,9 +857,7 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
       <section class="gallery-wrap reveal"><p class="lbl">Gallery</p>
         <figure class="gallery media-slot" data-lightbox data-label="AFRL gallery">
           <img class="slot-media" src="assets/afrl-thermal.jpg" alt="Ansys Fluent temperature contour through the enclosure" loading="lazy">
-          <img class="slot-media" src="assets/afrl-thermal-temps.png" alt="Converged component temperatures from a thermal run" loading="lazy">
-          <img class="slot-media" src="assets/afrl-thermal-r001.png" alt="Worst-case baseline run, fan off" loading="lazy">
-          <img class="slot-media" src="assets/afrl-thermal-model.png" alt="Simplified CAD model used for the simulation" loading="lazy">          <img class="slot-media" src="assets/afrl-g1.jpg" alt="AFRL render" loading="lazy">
+          <img class="slot-media" src="assets/afrl-thermal-temps.png" alt="Converged component temperatures from a thermal run" loading="lazy">          <img class="slot-media" src="assets/afrl-g1.jpg" alt="AFRL render" loading="lazy">
           <img class="slot-media" src="assets/afrl-g2.jpg" alt="AFRL render" loading="lazy">
           <figcaption class="slot-label">[AFRL gallery — renders when cleared]</figcaption>
         </figure>
