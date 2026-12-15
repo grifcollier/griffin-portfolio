@@ -365,6 +365,24 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
 .tl-links{margin-top:10px}
 .tl-link{display:inline-block; margin:0 16px 4px 0; font-size:14px; font-weight:500; color:var(--accent); text-decoration:none}
 .tl-link:hover{text-decoration:underline}
+/* Hangar: personal aircraft builds */
+.hangar-lead{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:40px; align-items:center; margin-top:48px}
+.hangar-shot{position:relative; aspect-ratio:4/3; border-radius:24px; overflow:hidden; background:var(--surface); display:flex; align-items:center; justify-content:center; text-align:center; padding:24px; font-family:var(--mono); font-size:13px; color:var(--muted)}
+.hangar-body{display:flex; flex-direction:column; gap:12px; min-width:0}
+.hangar-body .flag{align-self:flex-start; font-family:var(--mono); font-size:11px; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); border:1px solid var(--line); border-radius:999px; padding:3px 10px}
+.hangar-body .tag{font-size:13px; font-weight:500; color:var(--muted)}
+.hangar-body h3{font-size:clamp(26px,3vw,36px); font-weight:600; letter-spacing:-.02em}
+.hangar-body p{margin:0; color:var(--muted); max-width:520px}
+.hangar-body .src{font-size:14px; color:var(--muted)}
+.hangar-body .src a{color:var(--accent); font-weight:500; text-decoration:none}
+.hangar-body .src a:hover{text-decoration:underline}
+.roadmap{list-style:none; margin:56px 0 0; padding:0; border-bottom:1px solid var(--line)}
+.road-item{display:grid; grid-template-columns:170px minmax(0,1fr); column-gap:40px; padding-block:22px; border-top:1px solid var(--line)}
+.road-status{font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding-top:5px}
+.road-item.now .road-status{color:var(--accent)}
+.road-item h3{font-size:22px; font-weight:600; letter-spacing:-.02em}
+.road-item p{margin:6px 0 0; color:var(--muted); font-size:16px; max-width:560px}
+@media (max-width:760px){.hangar-lead{grid-template-columns:1fr; gap:24px} .road-item{grid-template-columns:1fr; row-gap:4px}}
 
 /* hero positioning tagline (under the name) */
 .hero .tagline{max-width:700px; margin:24px 0 0; font-size:clamp(21px,2.5vw,30px); font-weight:600; line-height:1.25; letter-spacing:-.02em; text-wrap:balance}
@@ -378,7 +396,7 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
 <nav aria-label="Primary">
   <div class="wrap">
     <a class="brand" href="#top" style="text-decoration:none; font-weight:600">Griffin Collier</a>
-    <div class="links"><a href="#background">Background</a><a href="#mission">Mission</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    <div class="links"><a href="#background">Background</a><a href="#mission">Mission</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#hangar">Hangar</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
   </div>
 </nav>
 
@@ -865,6 +883,37 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
       </section>
     </div>
   </article>
+</section>
+
+<section id="hangar" class="section">
+  <div class="wrap">
+    <h2 class="reveal">Hangar</h2>
+    <p class="sub reveal">Aircraft I'm building on my own time, working toward designing my own.</p>
+    <article class="hangar-lead reveal">
+      <figure class="hangar-shot media-slot" data-lightbox data-label="Gö 1 Wolf V2 build">
+        <img class="slot-media" src="assets/hangar-wolf.jpg" alt="3D-printed parts for the Eclipson Gö 1 Wolf V2" loading="lazy">
+        <figcaption class="slot-label">[Photo: Wolf V2 printed parts]</figcaption>
+      </figure>
+      <div class="hangar-body">
+        <span class="flag">In progress · printing parts</span>
+        <span class="tag">Personal build</span>
+        <h3>Eclipson Gö 1 Wolf V2</h3>
+        <p>A 3D-printed, motorized take on the Gö 1, the single-seat German glider first built in 1935. It's my first full aircraft build, and I'm in the early phase: printing the parts.</p>
+        <dl class="spec">
+          <div><dt>Wingspan</dt><dd>1.2 m</dd></div>
+          <div><dt>Length</dt><dd>760 mm</dd></div>
+          <div><dt>Construction</dt><dd>3D printed, light-weight PLA for the wing and tail</dd></div>
+        </dl>
+        <p class="src">Design by Eclipson Airplanes. <a href="https://www.eclipson-airplanes.com/g%C3%B61wolf" target="_blank" rel="noopener">See the design →</a></p>
+      </div>
+    </article>
+    <ol class="roadmap">
+      <li class="road-item now reveal"><span class="road-status">Now</span><div><h3>Gö 1 Wolf V2</h3><p>Printing parts, then assembly, electronics, and first flight.</p></div></li>
+      <li class="road-item reveal"><span class="road-status">Next</span><div><h3>Twin-engine fixed-wing</h3><p>A twin-engine airplane with both flaps and ailerons.</p></div></li>
+      <li class="road-item reveal"><span class="road-status">Later</span><div><h3>VTOL</h3><p>A vertical-takeoff aircraft.</p></div></li>
+      <li class="road-item reveal"><span class="road-status">Goal</span><div><h3>My own design</h3><p>Design an aircraft of my own, aiming for within a year.</p></div></li>
+    </ol>
+  </div>
 </section>
 
 <section id="skills" class="section">
