@@ -224,6 +224,7 @@ a.card{text-decoration:none; color:inherit}
 figure{margin:0}
 .media-slot{position:relative; overflow:hidden}
 .slot-label{transition:opacity .4s ease}
+.slot-media.fit{object-fit:contain} /* tall CAD images: show the whole thing instead of cropping */
 .slot-media{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; display:block; border-radius:inherit; transition:opacity .6s ease, transform .5s cubic-bezier(.2,.7,.2,1)}
 .media-slot.has-media .slot-media.cover{opacity:1}
 .media-slot.has-media>.slot-label{opacity:0; visibility:hidden}
@@ -479,7 +480,7 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
         <div class="pc-body"><span class="tag">Purdue Aerial Robotics Team</span><h3>Carbon-fiber SUAS airframe</h3><p>Hand-built fuselage and wings for an autonomous competition UAV.</p><span class="more">View project →</span></div>
       </a>
       <a class="proj-card reveal" href="#proj-afrl">
-        <div class="thumb media-slot"><img class="slot-media" src="assets/afrl-lead.jpg" alt="AFRL counter-UAS concept" loading="lazy"><span class="slot-label">[AFRL render, when cleared]</span></div>
+        <div class="thumb media-slot"><img class="slot-media fit" src="assets/afrl-lead.png" alt="CAD of the full counter-UAS system" loading="lazy"><span class="slot-label">[AFRL system CAD]</span></div>
         <div class="pc-body"><span class="flag">In progress</span><span class="tag">Auburn Senior Design</span><h3>AFRL counter-UAS</h3><p>A man-portable counter-sUAS system to protect small tactical teams.</p><span class="more">View project →</span></div>
       </a>
     </div>
@@ -811,7 +812,7 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
       <p class="one-line reveal">A man-portable counter-sUAS system to protect small tactical teams from Group 1 drone threats.</p>
       <p class="reveal"><span class="wip-badge">Work in progress</span></p>
       <figure class="lead media-slot reveal" data-lightbox data-label="AFRL concept render">
-        <img class="slot-media" src="assets/afrl-lead.jpg" alt="AFRL counter-UAS concept render" loading="lazy">
+        <img class="slot-media fit" src="assets/afrl-lead.png" alt="CAD of the full counter-UAS system: sealed case with sensors on top and electronics inside" loading="lazy">
         <figcaption class="slot-label">[AFRL concept render, when cleared]</figcaption>
       </figure>
       <div class="proj-grid">
