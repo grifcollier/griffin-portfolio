@@ -373,6 +373,9 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
 .hangar-body .tag{font-size:13px; font-weight:500; color:var(--muted)}
 .hangar-body h3{font-size:clamp(26px,3vw,36px); font-weight:600; letter-spacing:-.02em}
 .hangar-body p{margin:0; color:var(--muted); max-width:520px}
+.hangar-body strong{color:var(--fg, inherit); font-weight:600}
+.hangar-body .spec{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 24px; margin:8px 0 4px}
+.hangar-body .spec div:last-child{grid-column:1/-1}
 .hangar-body .src{font-size:14px; color:var(--muted)}
 .hangar-body .src a{color:var(--accent); font-weight:500; text-decoration:none}
 .hangar-body .src a:hover{text-decoration:underline}
@@ -899,12 +902,19 @@ a.proj-card::after{content:""; position:absolute; inset:0; border-radius:inherit
         <span class="tag">Personal build</span>
         <h3>Eclipson Gö 1 Wolf V2</h3>
         <p>A 3D-printed, motorized take on the Gö 1, the single-seat German glider first built in 1935. It's my first full aircraft build, and I'm in the early phase: printing the parts.</p>
+        <p><strong>Why:</strong> build experience on a complete printed airframe, from parts through flight, on the way to designing my own.</p>
         <dl class="spec">
-          <div><dt>Wingspan</dt><dd>1.2 m</dd></div>
-          <div><dt>Length</dt><dd>760 mm</dd></div>
+          <div><dt>Wingspan</dt><dd>1.2 m (47 in)</dd></div>
+          <div><dt>Length</dt><dd>760 mm (30 in)</dd></div>
+          <div><dt>Wing area</dt><dd>17 dm² (264 in²)</dd></div>
+          <div><dt>Aspect ratio</dt><dd>10</dd></div>
+          <div><dt>Takeoff weight</dt><dd>600–750 g (1.3–1.7 lb), by print material</dd></div>
+          <div><dt>Stall speed</dt><dd>24–32 km/h (15–20 mph)</dd></div>
+          <div><dt>Power</dt><dd>Single electric motor and prop, 2S or 3S battery</dd></div>
+          <div><dt>Control</dt><dd>5-channel radio, 3 servos</dd></div>
           <div><dt>Construction</dt><dd>3D printed, mostly lightweight PLA with regular PLA for structural parts</dd></div>
         </dl>
-        <p class="src">Design and render by Eclipson Airplanes. <a href="https://www.eclipson-airplanes.com/g%C3%B61wolf" target="_blank" rel="noopener">See the design →</a></p>
+        <p class="src">Specs are the designer's published figures; my build may differ. Design and render by Eclipson Airplanes. <a href="https://www.eclipson-airplanes.com/g%C3%B61wolf" target="_blank" rel="noopener">See the design →</a></p>
       </div>
     </article>
     <ol class="roadmap">
